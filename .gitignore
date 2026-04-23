@@ -1,3 +1,5 @@
 **/picoclaw/
 **/.claude/
 **/.venv/
+_site/
+__pycache__/
