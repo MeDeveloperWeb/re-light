@@ -1,0 +1,42 @@
+ Information Security
+           👉Assignment - 
+1. Define digital signature and it's working flow with a neat diagram and an algorithm
+
+2. Describe AAAAA (5's A) in information security 
+
+3. Details the DES and AES implementation and its merits
+
+4. Details cryptography with its major kinds and illaborate it's merits and demerits 
+           
+
+
+
+ Theory of Computation
+           👉Assignment - 
+What do you mean by pumping lemma? Details it's role in CFG (Contexts free grammar).
+
+Describe push down automata with a suitable example.
+
+Details the processor to convert NFA to DFA with suitable example.
+
+Write short note on following:
+   1.  Derivation tree and ambiguity
+2. Parsing
+3. Kleen's theorem
+
+Data Communication 
+
+Assigmnet: 
+Data traffic conjunction, control and quality of service
+
+
+
+
+
+
+
+
+
+
+
+bhai ye assignment bhi banane h??
